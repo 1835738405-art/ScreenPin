@@ -1,0 +1,5 @@
+pillow>=9.0
+pynput>=1.7
+rapidocr>=3.0
+numpy>=1.20
+requests>=2.25
